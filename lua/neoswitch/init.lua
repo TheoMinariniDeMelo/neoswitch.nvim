@@ -1,3 +1,3 @@
-local w = require("neoswitch.window")
+local M = require("neoswitch.switcher")
 
-w.open_window()
+return M
